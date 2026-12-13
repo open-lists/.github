@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Add a project
+    url: https://github.com/open-lists
+    about: Projects are added with a pull request, not an issue. Open the list that fits and read its AGENTS.md.
+  - name: NKS Hub catalog
+    url: https://katalog.nks-hub.cz
+    about: Entries of all lists are published here. Translations and logos are edited in the catalog.

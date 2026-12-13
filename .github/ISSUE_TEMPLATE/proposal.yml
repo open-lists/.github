@@ -1,0 +1,35 @@
+name: New section, tag or list
+description: Propose a section in this list, a tag in list-kit or a whole new list.
+title: "Proposal: "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you propose
+      options:
+        - A new section in this list
+        - A new tag
+        - A new list
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Title of the section or list, or the tag code with its English name.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What belongs in it and what does not.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Projects that would go there
+      description: At least 5 projects with their addresses. A section or list for one project is not created.
+    validations:
+      required: true
