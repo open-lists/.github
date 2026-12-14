@@ -4,13 +4,13 @@ This file applies to every repository of the organization that has no `CONTRIBUT
 
 ## Lists (`awesome-*`)
 
-Each list keeps one JSON file per project in `entries/` and, optionally, the project's official
-icon in `icons/` and images in `images/`. To add or correct a project, open a pull request that
+Each list keeps one JSON file per project in `entries/` and, optionally, a long description in
+`descriptions/`, the project's official icon in `icons/` and images in `images/`. To add or correct a project, open a pull request that
 changes those files. The list's `AGENTS.md` holds the file format, the rules the check enforces and
 the command that runs the check on your machine.
 
 - A pull request from outside the organization holds at most 3 entries and changes only files in
-  `entries/`, `icons/` and `images/`.
+  `entries/`, `descriptions/`, `icons/` and `images/`.
 - `README.md`, `catalog.lock.json` and `stats.json` are written by a bot. Do not edit them.
 - If the project is yours, say so in the pull request.
 - Pull requests generated in bulk are closed without review.

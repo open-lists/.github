@@ -86,7 +86,8 @@ project went away or was archived.
    An entry can have an icon: add the project's official icon as `icons/<slug>.png`, a square PNG
    of 128 to 512 px and at most 102400 bytes, and the catalog shows it as the project's logo. For
    your own project you can add up to 6 screenshots in `images/<slug>/` and list them in `images` of
-   the entry.
+   the entry. A longer text for the catalog page, 200 to 6000 characters of Markdown in English, goes
+   to `descriptions/<slug>.md`.
 
 3. Open a pull request with at most 3 entries and say how you relate to the project.
    [awesome-dev-tools#1](https://github.com/open-lists/awesome-dev-tools/pull/1) added this
