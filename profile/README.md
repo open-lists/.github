@@ -51,27 +51,17 @@
 
 ## How an entry gets published
 
-```mermaid
-flowchart TD
-  pr["Pull request<br>entries/#lt;slug#gt;.json"] --> check{"Check workflow"}
-  check -- "problems, each with a fix" --> pr
-  check -- "passes" --> merge["Maintainer merges"]
-  merge --> publish["Publish workflow"]
-  publish --> page["Page in the catalog"]
-  publish --> readme["README and catalog.lock.json<br>written by a bot"]
-```
+| Step | Done by | What happens |
+|---|---|---|
+| 1. Pull request | contributor | Adds or edits `entries/<slug>.json` in one list. |
+| 2. Check | workflow, read-only token | Validates the file against the schema, compares it with the other entries, opens the project's address and asks the GitHub API whether the repository exists, is archived or has moved, and which licence it states. Each problem is reported with its fix. |
+| 3. Merge | maintainer | Reviews and merges. Nothing is merged automatically. |
+| 4. Publish | workflow on `main` | Sends the whole list to the catalog. The catalog creates the new page, links entries it already knows and hides an entry whose file was deleted. |
+| 5. Links | bot | Writes the catalog links into the list's `README.md` and `catalog.lock.json`. |
 
-The check runs on every pull request with a read-only token. It validates the file against the
-schema, compares it with the other entries, opens the project's address and asks the GitHub API
-whether the repository exists, is archived or has moved, and which licence it states.
-
-Publishing starts only after a merge to `main`. The workflow sends the whole list to the catalog
-with a short-lived GitHub Actions identity token, so no secret is stored in any repository. The
-catalog creates the new page, links entries it already knows, and hides an entry whose file was
-deleted. Then a bot writes the catalog links into the list's README.
-
-A weekly run checks every address again and opens an issue when a project went away or was
-archived.
+The publish workflow signs in with a short-lived GitHub Actions identity token, so no secret is
+stored in any repository. A weekly run checks every address again and opens an issue when a
+project went away or was archived.
 
 ## Add a project
 
