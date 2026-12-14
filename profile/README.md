@@ -77,9 +77,9 @@ project went away or was archived.
      "description": "Command-line client for Gmail and Google Calendar that reads, searches, sends and organizes mail, with JSON output for scripts and a standalone binary.",
      "kind": "software",
      "section": "command-line",
-     "tags": ["cli", "email", "calendar"],
+     "tags": ["email", "calendar", "json", "automation", "czech"],
      "license": "MIT",
-     "platforms": ["windows", "macos", "linux"]
+     "platforms": ["windows", "macos", "linux", "cli"]
    }
    ```
 
@@ -87,8 +87,8 @@ project went away or was archived.
    of 128 to 512 px and at most 102400 bytes, and the catalog shows it as the project's logo.
 
 3. Open a pull request with at most 3 entries and say how you relate to the project.
-   [awesome-dev-tools#1](https://github.com/open-lists/awesome-dev-tools/pull/1) added the file
-   above, including one failed check and its fix.
+   [awesome-dev-tools#1](https://github.com/open-lists/awesome-dev-tools/pull/1) added this
+   project, including one failed check and its fix.
 4. A maintainer reviews and merges. Nothing is merged automatically.
 
 Entries are written in English. Catalog editors add the Czech and Slovak text in the catalog.
