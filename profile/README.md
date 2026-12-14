@@ -53,7 +53,7 @@
 
 ```mermaid
 flowchart LR
-  pr["Pull request<br>entries/&lt;slug&gt;.json"] --> check{"Check workflow"}
+  pr["Pull request<br>entries/#lt;slug#gt;.json"] --> check{"Check workflow"}
   check -- "problems, each with a fix" --> pr
   check -- "passes" --> merge["Maintainer merges"]
   merge --> publish["Publish workflow"]
