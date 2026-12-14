@@ -52,7 +52,7 @@
 ## How an entry gets published
 
 ```mermaid
-flowchart LR
+flowchart TD
   pr["Pull request<br>entries/#lt;slug#gt;.json"] --> check{"Check workflow"}
   check -- "problems, each with a fix" --> pr
   check -- "passes" --> merge["Maintainer merges"]
