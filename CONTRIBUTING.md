@@ -4,12 +4,13 @@ This file applies to every repository of the organization that has no `CONTRIBUT
 
 ## Lists (`awesome-*`)
 
-Each list keeps one JSON file per project in `entries/`. To add or correct a project, open a pull
-request that changes those files. The list's `AGENTS.md` holds the file format, the rules the
-check enforces and the command that runs the check on your machine.
+Each list keeps one JSON file per project in `entries/` and, optionally, the project's official
+icon in `icons/`. To add or correct a project, open a pull request that changes those files. The
+list's `AGENTS.md` holds the file format, the rules the check enforces and the command that runs
+the check on your machine.
 
 - A pull request from outside the organization holds at most 3 entries and changes only files in
-  `entries/`.
+  `entries/` and `icons/`.
 - `README.md`, `catalog.lock.json` and `stats.json` are written by a bot. Do not edit them.
 - If the project is yours, say so in the pull request.
 - Pull requests generated in bulk are closed without review.
@@ -31,4 +32,4 @@ the shared workflows. It needs Node.js 22 and has no dependencies.
 
 The [code of conduct](CODE_OF_CONDUCT.md) applies in all repositories. List data is released under
 CC0 1.0 and the code of list-kit under the MIT License; by contributing you agree to the licence of
-the repository you contribute to.
+the repository you contribute to. Icons belong to their projects and CC0 does not apply to them.
